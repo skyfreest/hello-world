@@ -1,0 +1,30 @@
+/* src/styles/hero.css */
+.hero {
+    margin: 0px 0px 0px 0px;
+}
+
+.heroText {
+    font-size: calc(20px + 1.5vw);
+    line-height: 1.1;
+    
+}
+
+.heroAuthor {
+    display: flex;
+}
+
+.heroAuthorImage {
+    border-radius: 50%;
+    height: 30px;
+}
+
+.heroAuthorText {
+    color: #595959;
+    margin: 0 0 0 10px;
+}
+
+.hero hr {
+    border: none;
+    border-bottom: 1px solid #ededed;
+        margin: 0;
+}

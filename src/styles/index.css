@@ -1,0 +1,8 @@
+.post-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* 2つの均等な幅のカラムを作成 */
+    gap: 30px;
+        /* 記事間の間隔を調整 */
+    
+}

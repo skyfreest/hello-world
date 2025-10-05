@@ -1,0 +1,8 @@
+/* styles/footer.css */
+.footer {
+padding: 2rem;
+    font-size: 15px;
+    color: #999;
+    background: #fff;
+    border-top: 1px solid #e5e7eb;
+}
