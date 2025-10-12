@@ -39,7 +39,7 @@ export const query = graphql`
               description
             }
             slug
-            updatedAt(locale: "ja-JP", formatString: "YYYY年MM月DD日")
+            createdAt(locale: "ja-JP", formatString: "YYYY年MM月DD日")
           }
         }
       }
