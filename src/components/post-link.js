@@ -4,7 +4,7 @@ import { Link } from "gatsby";
 
 export default function PostLink({ post }) {
 
-    const { title, updatedAt, image } = post; /*, image */
+    const { title, createdAt, image } = post; /*, image */
     const description = post.description.description;
     const pageLink = `/post/${post.slug}/`
 
